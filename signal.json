@@ -1,7 +1,7 @@
 {
   "title": "국내 / 해외 ETF 보유전략",
   "today_date": "2026-12-05",
-  "generated_at_kst": "2026-12-05 00:16:54 KST",
+  "generated_at_kst": "2026-12-05 11:53:19 KST",
   "page_notice": "국내/해외 모두 직전 거래일 마감 기준",
   "markets": {
     "overseas": {
@@ -33,15 +33,15 @@
           "fallback_not_recommended=True"
         ],
         "display": {
-          "last_close": "656.77",
-          "daily_return": "-2.29%",
-          "ema5": "661.25",
-          "ema20": "668.39",
-          "ema5_slope": "-2.2406",
-          "ema20_slope": "-0.9680",
-          "ema5_slope_pct": "-0.3377%",
-          "ema20_slope_pct": "-0.1446%",
-          "price_distance_pct": "1.74%"
+          "last_close": "654.41",
+          "daily_return": "-2.64%",
+          "ema5": "660.46",
+          "ema20": "668.20",
+          "ema5_slope": "-3.0272",
+          "ema20_slope": "-1.1494",
+          "ema5_slope_pct": "-0.4563%",
+          "ema20_slope_pct": "-0.1717%",
+          "price_distance_pct": "2.06%"
         },
         "conditions": {
           "cond_ema_cross": false,
@@ -57,24 +57,24 @@
           "is_sideways": false
         },
         "condition_values": {
-          "ema20_strength_abs": 0.968018,
-          "ema20_strength_pct": 0.1446,
-          "price_distance_pct": 1.7379,
+          "ema20_strength_abs": 1.149437,
+          "ema20_strength_pct": 0.1717,
+          "price_distance_pct": 2.0642,
           "below_lookback_count": 3,
-          "down_acceleration_ratio": 2.3146
+          "down_acceleration_ratio": 2.6337
         },
         "latest_price_info": {
-          "last_close_raw": 656.77,
+          "last_close_raw": 654.41,
           "prev_close_raw": 672.16,
-          "daily_return_pct_raw": -2.29
+          "daily_return_pct_raw": -2.64
         },
         "latest_indicator_info": {
-          "ema5_raw": 661.2511,
-          "ema20_raw": 668.3861,
-          "ema5_slope_raw": -2.240587,
-          "ema20_slope_raw": -0.968018,
-          "ema5_slope_pct": -0.3377,
-          "ema20_slope_pct": -0.1446
+          "ema5_raw": 660.4644,
+          "ema20_raw": 668.2032,
+          "ema5_slope_raw": -3.027229,
+          "ema20_slope_raw": -1.149437,
+          "ema5_slope_pct": -0.4563,
+          "ema20_slope_pct": -0.1717
         }
       },
       "alt_review": {
@@ -93,17 +93,17 @@
             "action_bucket": "SELL",
             "reason": "SOXX 직전 거래일 종가가 전일 대비 3% 이상 하락해 긴급 피신 조건이 발동했습니다.",
             "final_trigger": "🚨 긴급 피신: SOXX 직전 거래일 -3% 급락 → 비추천",
-            "score": -1414.5968,
+            "score": -1314.5254,
             "display": {
-              "last_close": "137.19",
-              "daily_return": "-6.86%",
-              "ema5": "140.26",
-              "ema20": "144.92",
-              "ema5_slope": "-1.5356",
-              "ema20_slope": "-0.6441",
-              "ema5_slope_pct": "-1.0830%",
-              "ema20_slope_pct": "-0.4425%",
-              "price_distance_pct": "5.33%"
+              "last_close": "137.60",
+              "daily_return": "-6.59%",
+              "ema5": "140.40",
+              "ema20": "144.95",
+              "ema5_slope": "-1.3989",
+              "ema20_slope": "-0.6125",
+              "ema5_slope_pct": "-0.9866%",
+              "ema20_slope_pct": "-0.4208%",
+              "price_distance_pct": "5.07%"
             },
             "conditions": {
               "cond_ema_cross": false,
@@ -127,59 +127,21 @@
             "recommendation": "비추천",
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
-            "market_state": "DOWNTREND_CONFIRMED",
-            "action_bucket": "SELL",
-            "reason": "하락 전환 조건 충족: EMA5/EMA20 기울기 음수, 하락 가속, 20EMA 아래 2봉 + 최근 5봉 중 3봉 이상 아래.",
-            "final_trigger": "📉 하락 전환 확정 → 비추천",
-            "score": -99.472,
+            "market_state": "SIDEWAYS",
+            "action_bucket": "SIDEWAYS",
+            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
+            "final_trigger": "🟡 하락 횡보 → 비추천",
+            "score": 30.0227,
             "display": {
-              "last_close": "62.38",
-              "daily_return": "-0.72%",
-              "ema5": "62.56",
-              "ema20": "63.02",
-              "ema5_slope": "-0.0913",
-              "ema20_slope": "-0.0533",
-              "ema5_slope_pct": "-0.1457%",
-              "ema20_slope_pct": "-0.0845%",
-              "price_distance_pct": "1.02%"
-            },
-            "conditions": {
-              "cond_ema_cross": false,
-              "cond_ema20_up": false,
-              "cond_ema5_up": false,
-              "cond_ema20_down": true,
-              "cond_ema5_down": true,
-              "cond_emergency_exit": false,
-              "cond_above_n": false,
-              "cond_below_n": true,
-              "cond_below_lookback_required": true,
-              "cond_down_acceleration": true,
-              "is_sideways": false
-            }
-          },
-          {
-            "base_symbol": "GLD",
-            "base_display_name": "GLD",
-            "leveraged_symbol": "UGL",
-            "leveraged_display_name": "UGL",
-            "recommendation": "비추천",
-            "signal_strength": 0,
-            "signal_strength_label": "NOT_RECOMMENDED",
-            "market_state": "UNCLEAR",
-            "action_bucket": "SELL",
-            "reason": "추세가 명확하지 않아 보유 비추천입니다.",
-            "final_trigger": "⚖️ 방향 불명확 → 비추천",
-            "score": 374.6501,
-            "display": {
-              "last_close": "341.39",
-              "daily_return": "-0.42%",
-              "ema5": "337.93",
-              "ema20": "347.23",
-              "ema5_slope": "+1.7255",
-              "ema20_slope": "-0.4873",
-              "ema5_slope_pct": "+0.5132%",
-              "ema20_slope_pct": "-0.1401%",
-              "price_distance_pct": "1.68%"
+              "last_close": "62.91",
+              "daily_return": "+0.13%",
+              "ema5": "62.74",
+              "ema20": "63.06",
+              "ema5_slope": "+0.0854",
+              "ema20_slope": "-0.0125",
+              "ema5_slope_pct": "+0.1362%",
+              "ema20_slope_pct": "-0.0199%",
+              "price_distance_pct": "0.24%"
             },
             "conditions": {
               "cond_ema_cross": false,
@@ -192,7 +154,45 @@
               "cond_below_n": true,
               "cond_below_lookback_required": true,
               "cond_down_acceleration": true,
-              "is_sideways": false
+              "is_sideways": true
+            }
+          },
+          {
+            "base_symbol": "GLD",
+            "base_display_name": "GLD",
+            "leveraged_symbol": "UGL",
+            "leveraged_display_name": "UGL",
+            "recommendation": "비추천",
+            "signal_strength": 0,
+            "signal_strength_label": "NOT_RECOMMENDED",
+            "market_state": "SIDEWAYS",
+            "action_bucket": "SIDEWAYS",
+            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
+            "final_trigger": "🟡 하락 횡보 → 비추천",
+            "score": 1721.2652,
+            "display": {
+              "last_close": "346.91",
+              "daily_return": "+1.19%",
+              "ema5": "339.78",
+              "ema20": "347.66",
+              "ema5_slope": "+3.5672",
+              "ema20_slope": "-0.0622",
+              "ema5_slope_pct": "+1.0610%",
+              "ema20_slope_pct": "-0.0179%",
+              "price_distance_pct": "0.21%"
+            },
+            "conditions": {
+              "cond_ema_cross": false,
+              "cond_ema20_up": false,
+              "cond_ema5_up": true,
+              "cond_ema20_down": true,
+              "cond_ema5_down": false,
+              "cond_emergency_exit": false,
+              "cond_above_n": false,
+              "cond_below_n": true,
+              "cond_below_lookback_required": true,
+              "cond_down_acceleration": true,
+              "is_sideways": true
             }
           }
         ]
@@ -211,19 +211,19 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-04",
-            "score": -2089.1804,
+            "score": -2664.0836,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "656.77",
-              "daily_return": "-2.29%",
-              "ema5": "661.25",
-              "ema20": "668.39",
-              "ema5_slope": "-2.2406",
-              "ema20_slope": "-0.9680",
-              "ema5_slope_pct": "-0.3377%",
-              "ema20_slope_pct": "-0.1446%",
-              "price_distance_pct": "1.74%"
+              "last_close": "654.41",
+              "daily_return": "-2.64%",
+              "ema5": "660.46",
+              "ema20": "668.20",
+              "ema5_slope": "-3.0272",
+              "ema20_slope": "-1.1494",
+              "ema5_slope_pct": "-0.4563%",
+              "ema20_slope_pct": "-0.1717%",
+              "price_distance_pct": "2.06%"
             }
           },
           {
@@ -238,19 +238,19 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-04",
-            "score": -2089.1804,
+            "score": -2664.0836,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "656.77",
-              "daily_return": "-2.29%",
-              "ema5": "661.25",
-              "ema20": "668.39",
-              "ema5_slope": "-2.2406",
-              "ema20_slope": "-0.9680",
-              "ema5_slope_pct": "-0.3377%",
-              "ema20_slope_pct": "-0.1446%",
-              "price_distance_pct": "1.74%"
+              "last_close": "654.41",
+              "daily_return": "-2.64%",
+              "ema5": "660.46",
+              "ema20": "668.20",
+              "ema5_slope": "-3.0272",
+              "ema20_slope": "-1.1494",
+              "ema5_slope_pct": "-0.4563%",
+              "ema20_slope_pct": "-0.1717%",
+              "price_distance_pct": "2.06%"
             }
           },
           {
@@ -265,19 +265,19 @@
             "reason": "SOXX 직전 거래일 종가가 전일 대비 3% 이상 하락해 긴급 피신 조건이 발동했습니다.",
             "final_trigger": "🚨 긴급 피신: SOXX 직전 거래일 -3% 급락 → 비추천",
             "signal_date": "2026-12-04",
-            "score": -1414.5968,
+            "score": -1314.5254,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "137.19",
-              "daily_return": "-6.86%",
-              "ema5": "140.26",
-              "ema20": "144.92",
-              "ema5_slope": "-1.5356",
-              "ema20_slope": "-0.6441",
-              "ema5_slope_pct": "-1.0830%",
-              "ema20_slope_pct": "-0.4425%",
-              "price_distance_pct": "5.33%"
+              "last_close": "137.60",
+              "daily_return": "-6.59%",
+              "ema5": "140.40",
+              "ema20": "144.95",
+              "ema5_slope": "-1.3989",
+              "ema20_slope": "-0.6125",
+              "ema5_slope_pct": "-0.9866%",
+              "ema20_slope_pct": "-0.4208%",
+              "price_distance_pct": "5.07%"
             }
           },
           {
@@ -287,24 +287,24 @@
             "leveraged_display_name": "ERX",
             "role": "ALTERNATIVE",
             "recommendation": "비추천",
-            "market_state": "DOWNTREND_CONFIRMED",
-            "action_bucket": "SELL",
-            "reason": "하락 전환 조건 충족: EMA5/EMA20 기울기 음수, 하락 가속, 20EMA 아래 2봉 + 최근 5봉 중 3봉 이상 아래.",
-            "final_trigger": "📉 하락 전환 확정 → 비추천",
+            "market_state": "SIDEWAYS",
+            "action_bucket": "SIDEWAYS",
+            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
+            "final_trigger": "🟡 하락 횡보 → 비추천",
             "signal_date": "2026-12-04",
-            "score": -99.472,
+            "score": 30.0227,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "62.38",
-              "daily_return": "-0.72%",
-              "ema5": "62.56",
-              "ema20": "63.02",
-              "ema5_slope": "-0.0913",
-              "ema20_slope": "-0.0533",
-              "ema5_slope_pct": "-0.1457%",
-              "ema20_slope_pct": "-0.0845%",
-              "price_distance_pct": "1.02%"
+              "last_close": "62.91",
+              "daily_return": "+0.13%",
+              "ema5": "62.74",
+              "ema20": "63.06",
+              "ema5_slope": "+0.0854",
+              "ema20_slope": "-0.0125",
+              "ema5_slope_pct": "+0.1362%",
+              "ema20_slope_pct": "-0.0199%",
+              "price_distance_pct": "0.24%"
             }
           },
           {
@@ -314,24 +314,24 @@
             "leveraged_display_name": "UGL",
             "role": "ALTERNATIVE",
             "recommendation": "비추천",
-            "market_state": "UNCLEAR",
-            "action_bucket": "SELL",
-            "reason": "추세가 명확하지 않아 보유 비추천입니다.",
-            "final_trigger": "⚖️ 방향 불명확 → 비추천",
+            "market_state": "SIDEWAYS",
+            "action_bucket": "SIDEWAYS",
+            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
+            "final_trigger": "🟡 하락 횡보 → 비추천",
             "signal_date": "2026-12-04",
-            "score": 374.6501,
+            "score": 1721.2652,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "341.39",
-              "daily_return": "-0.42%",
-              "ema5": "337.93",
-              "ema20": "347.23",
-              "ema5_slope": "+1.7255",
-              "ema20_slope": "-0.4873",
-              "ema5_slope_pct": "+0.5132%",
-              "ema20_slope_pct": "-0.1401%",
-              "price_distance_pct": "1.68%"
+              "last_close": "346.91",
+              "daily_return": "+1.19%",
+              "ema5": "339.78",
+              "ema20": "347.66",
+              "ema5_slope": "+3.5672",
+              "ema20_slope": "-0.0622",
+              "ema5_slope_pct": "+1.0610%",
+              "ema20_slope_pct": "-0.0179%",
+              "price_distance_pct": "0.21%"
             }
           }
         ],
@@ -349,19 +349,19 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-04",
-            "score": -2089.1804,
+            "score": -2664.0836,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "656.77",
-              "daily_return": "-2.29%",
-              "ema5": "661.25",
-              "ema20": "668.39",
-              "ema5_slope": "-2.2406",
-              "ema20_slope": "-0.9680",
-              "ema5_slope_pct": "-0.3377%",
-              "ema20_slope_pct": "-0.1446%",
-              "price_distance_pct": "1.74%"
+              "last_close": "654.41",
+              "daily_return": "-2.64%",
+              "ema5": "660.46",
+              "ema20": "668.20",
+              "ema5_slope": "-3.0272",
+              "ema20_slope": "-1.1494",
+              "ema5_slope_pct": "-0.4563%",
+              "ema20_slope_pct": "-0.1717%",
+              "price_distance_pct": "2.06%"
             }
           },
           {
@@ -376,19 +376,19 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-04",
-            "score": -2089.1804,
+            "score": -2664.0836,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "656.77",
-              "daily_return": "-2.29%",
-              "ema5": "661.25",
-              "ema20": "668.39",
-              "ema5_slope": "-2.2406",
-              "ema20_slope": "-0.9680",
-              "ema5_slope_pct": "-0.3377%",
-              "ema20_slope_pct": "-0.1446%",
-              "price_distance_pct": "1.74%"
+              "last_close": "654.41",
+              "daily_return": "-2.64%",
+              "ema5": "660.46",
+              "ema20": "668.20",
+              "ema5_slope": "-3.0272",
+              "ema20_slope": "-1.1494",
+              "ema5_slope_pct": "-0.4563%",
+              "ema20_slope_pct": "-0.1717%",
+              "price_distance_pct": "2.06%"
             }
           },
           {
@@ -403,21 +403,23 @@
             "reason": "SOXX 직전 거래일 종가가 전일 대비 3% 이상 하락해 긴급 피신 조건이 발동했습니다.",
             "final_trigger": "🚨 긴급 피신: SOXX 직전 거래일 -3% 급락 → 비추천",
             "signal_date": "2026-12-04",
-            "score": -1414.5968,
+            "score": -1314.5254,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "137.19",
-              "daily_return": "-6.86%",
-              "ema5": "140.26",
-              "ema20": "144.92",
-              "ema5_slope": "-1.5356",
-              "ema20_slope": "-0.6441",
-              "ema5_slope_pct": "-1.0830%",
-              "ema20_slope_pct": "-0.4425%",
-              "price_distance_pct": "5.33%"
+              "last_close": "137.60",
+              "daily_return": "-6.59%",
+              "ema5": "140.40",
+              "ema20": "144.95",
+              "ema5_slope": "-1.3989",
+              "ema20_slope": "-0.6125",
+              "ema5_slope_pct": "-0.9866%",
+              "ema20_slope_pct": "-0.4208%",
+              "price_distance_pct": "5.07%"
             }
-          },
+          }
+        ],
+        "sideways_assets": [
           {
             "symbol": "ERX",
             "display_name": "ERX",
@@ -425,24 +427,24 @@
             "leveraged_display_name": "ERX",
             "role": "ALTERNATIVE",
             "recommendation": "비추천",
-            "market_state": "DOWNTREND_CONFIRMED",
-            "action_bucket": "SELL",
-            "reason": "하락 전환 조건 충족: EMA5/EMA20 기울기 음수, 하락 가속, 20EMA 아래 2봉 + 최근 5봉 중 3봉 이상 아래.",
-            "final_trigger": "📉 하락 전환 확정 → 비추천",
+            "market_state": "SIDEWAYS",
+            "action_bucket": "SIDEWAYS",
+            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
+            "final_trigger": "🟡 하락 횡보 → 비추천",
             "signal_date": "2026-12-04",
-            "score": -99.472,
+            "score": 30.0227,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "62.38",
-              "daily_return": "-0.72%",
-              "ema5": "62.56",
-              "ema20": "63.02",
-              "ema5_slope": "-0.0913",
-              "ema20_slope": "-0.0533",
-              "ema5_slope_pct": "-0.1457%",
-              "ema20_slope_pct": "-0.0845%",
-              "price_distance_pct": "1.02%"
+              "last_close": "62.91",
+              "daily_return": "+0.13%",
+              "ema5": "62.74",
+              "ema20": "63.06",
+              "ema5_slope": "+0.0854",
+              "ema20_slope": "-0.0125",
+              "ema5_slope_pct": "+0.1362%",
+              "ema20_slope_pct": "-0.0199%",
+              "price_distance_pct": "0.24%"
             }
           },
           {
@@ -452,28 +454,27 @@
             "leveraged_display_name": "UGL",
             "role": "ALTERNATIVE",
             "recommendation": "비추천",
-            "market_state": "UNCLEAR",
-            "action_bucket": "SELL",
-            "reason": "추세가 명확하지 않아 보유 비추천입니다.",
-            "final_trigger": "⚖️ 방향 불명확 → 비추천",
+            "market_state": "SIDEWAYS",
+            "action_bucket": "SIDEWAYS",
+            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
+            "final_trigger": "🟡 하락 횡보 → 비추천",
             "signal_date": "2026-12-04",
-            "score": 374.6501,
+            "score": 1721.2652,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "341.39",
-              "daily_return": "-0.42%",
-              "ema5": "337.93",
-              "ema20": "347.23",
-              "ema5_slope": "+1.7255",
-              "ema20_slope": "-0.4873",
-              "ema5_slope_pct": "+0.5132%",
-              "ema20_slope_pct": "-0.1401%",
-              "price_distance_pct": "1.68%"
+              "last_close": "346.91",
+              "daily_return": "+1.19%",
+              "ema5": "339.78",
+              "ema20": "347.66",
+              "ema5_slope": "+3.5672",
+              "ema20_slope": "-0.0622",
+              "ema5_slope_pct": "+1.0610%",
+              "ema20_slope_pct": "-0.0179%",
+              "price_distance_pct": "0.21%"
             }
           }
-        ],
-        "sideways_assets": []
+        ]
       },
       "chart_data": {
         "labels": [
@@ -598,7 +599,7 @@
           670.01,
           666.26,
           672.16,
-          656.77
+          654.41
         ],
         "ema5_data": [
           714.14,
@@ -660,7 +661,7 @@
           655.61,
           659.16,
           663.49,
-          661.25
+          660.46
         ],
         "ema20_data": [
           714.14,
@@ -722,7 +723,7 @@
           669.37,
           669.13,
           669.36,
-          668.39
+          668.21
         ]
       }
     },
