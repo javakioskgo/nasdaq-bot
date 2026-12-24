@@ -1,12 +1,12 @@
 {
   "title": "국내 / 해외 ETF 보유전략",
   "today_date": "2026-12-24",
-  "generated_at_kst": "2026-12-24 10:24:08 KST",
+  "generated_at_kst": "2026-12-24 23:17:14 KST",
   "page_notice": "국내/해외 모두 직전 거래일 마감 기준",
   "markets": {
     "overseas": {
       "title": "해외 ETF 추천 시그널",
-      "signal_date": "2026-12-22",
+      "signal_date": "2026-12-23",
       "signal": "TQQQ",
       "signal_display_name": "TQQQ",
       "reason": "QQQ가 상승 추세로 판단되어 TQQQ를 보유합니다.",
@@ -35,15 +35,15 @@
           "cond_above_n=True"
         ],
         "display": {
-          "last_close": "669.19",
-          "daily_return": "-1.30%",
-          "ema5": "665.35",
-          "ema20": "658.46",
-          "ema5_slope": "+1.9221",
-          "ema20_slope": "+0.8938",
-          "ema5_slope_pct": "+0.2897%",
-          "ema20_slope_pct": "+0.1359%",
-          "price_distance_pct": "1.63%"
+          "last_close": "677.26",
+          "daily_return": "+1.21%",
+          "ema5": "669.32",
+          "ema20": "659.91",
+          "ema5_slope": "+3.9714",
+          "ema20_slope": "+1.4458",
+          "ema5_slope_pct": "+0.5969%",
+          "ema20_slope_pct": "+0.2196%",
+          "price_distance_pct": "2.63%"
         },
         "conditions": {
           "cond_ema_cross": true,
@@ -59,24 +59,24 @@
           "is_sideways": false
         },
         "condition_values": {
-          "ema20_strength_abs": 0.893802,
-          "ema20_strength_pct": 0.1359,
-          "price_distance_pct": 1.6289,
-          "below_lookback_count": 1,
-          "down_acceleration_ratio": 2.1504
+          "ema20_strength_abs": 1.445818,
+          "ema20_strength_pct": 0.2196,
+          "price_distance_pct": 2.6291,
+          "below_lookback_count": 0,
+          "down_acceleration_ratio": 2.7468
         },
         "latest_price_info": {
-          "last_close_raw": 669.19,
-          "prev_close_raw": 677.99,
-          "daily_return_pct_raw": -1.3
+          "last_close_raw": 677.26,
+          "prev_close_raw": 669.19,
+          "daily_return_pct_raw": 1.21
         },
         "latest_indicator_info": {
-          "ema5_raw": 665.3459,
-          "ema20_raw": 658.4644,
-          "ema5_slope_raw": 1.922072,
-          "ema20_slope_raw": 0.893802,
-          "ema5_slope_pct": 0.2897,
-          "ema20_slope_pct": 0.1359
+          "ema5_raw": 669.3172,
+          "ema20_raw": 659.9102,
+          "ema5_slope_raw": 3.971384,
+          "ema20_slope_raw": 1.445818,
+          "ema5_slope_pct": 0.5969,
+          "ema20_slope_pct": 0.2196
         }
       },
       "alt_review": {
@@ -97,20 +97,20 @@
             "action_bucket": "BUY",
             "reason": "상승 복귀 조건 충족: EMA5/EMA20 기울기 양수, 종가가 20EMA 위 4봉 연속입니다.",
             "final_trigger": "📈 상승 복귀 확인 → 추천",
-            "signal_date": "2026-12-22",
-            "score": 1854.0236,
+            "signal_date": "2026-12-23",
+            "score": 3430.1955,
             "signal_strength": 2,
             "signal_strength_label": "STRONG_UPTREND",
             "display": {
-              "last_close": "669.19",
-              "daily_return": "-1.30%",
-              "ema5": "665.35",
-              "ema20": "658.46",
-              "ema5_slope": "+1.9221",
-              "ema20_slope": "+0.8938",
-              "ema5_slope_pct": "+0.2897%",
-              "ema20_slope_pct": "+0.1359%",
-              "price_distance_pct": "1.63%"
+              "last_close": "677.26",
+              "daily_return": "+1.21%",
+              "ema5": "669.32",
+              "ema20": "659.91",
+              "ema5_slope": "+3.9714",
+              "ema20_slope": "+1.4458",
+              "ema5_slope_pct": "+0.5969%",
+              "ema20_slope_pct": "+0.2196%",
+              "price_distance_pct": "2.63%"
             }
           },
           {
@@ -124,20 +124,20 @@
             "action_bucket": "BUY",
             "reason": "상승 복귀 조건 충족: EMA5/EMA20 기울기 양수, 종가가 20EMA 위 4봉 연속입니다.",
             "final_trigger": "📈 상승 복귀 확인 → 추천",
-            "signal_date": "2026-12-22",
-            "score": 1854.0236,
+            "signal_date": "2026-12-23",
+            "score": 3430.1955,
             "signal_strength": 2,
             "signal_strength_label": "STRONG_UPTREND",
             "display": {
-              "last_close": "669.19",
-              "daily_return": "-1.30%",
-              "ema5": "665.35",
-              "ema20": "658.46",
-              "ema5_slope": "+1.9221",
-              "ema20_slope": "+0.8938",
-              "ema5_slope_pct": "+0.2897%",
-              "ema20_slope_pct": "+0.1359%",
-              "price_distance_pct": "1.63%"
+              "last_close": "677.26",
+              "daily_return": "+1.21%",
+              "ema5": "669.32",
+              "ema20": "659.91",
+              "ema5_slope": "+3.9714",
+              "ema20_slope": "+1.4458",
+              "ema5_slope_pct": "+0.5969%",
+              "ema20_slope_pct": "+0.2196%",
+              "price_distance_pct": "2.63%"
             }
           }
         ],
@@ -153,20 +153,20 @@
             "action_bucket": "BUY",
             "reason": "상승 복귀 조건 충족: EMA5/EMA20 기울기 양수, 종가가 20EMA 위 4봉 연속입니다.",
             "final_trigger": "📈 상승 복귀 확인 → 추천",
-            "signal_date": "2026-12-22",
-            "score": 1854.0236,
+            "signal_date": "2026-12-23",
+            "score": 3430.1955,
             "signal_strength": 2,
             "signal_strength_label": "STRONG_UPTREND",
             "display": {
-              "last_close": "669.19",
-              "daily_return": "-1.30%",
-              "ema5": "665.35",
-              "ema20": "658.46",
-              "ema5_slope": "+1.9221",
-              "ema20_slope": "+0.8938",
-              "ema5_slope_pct": "+0.2897%",
-              "ema20_slope_pct": "+0.1359%",
-              "price_distance_pct": "1.63%"
+              "last_close": "677.26",
+              "daily_return": "+1.21%",
+              "ema5": "669.32",
+              "ema20": "659.91",
+              "ema5_slope": "+3.9714",
+              "ema20_slope": "+1.4458",
+              "ema5_slope_pct": "+0.5969%",
+              "ema20_slope_pct": "+0.2196%",
+              "price_distance_pct": "2.63%"
             }
           },
           {
@@ -180,20 +180,20 @@
             "action_bucket": "BUY",
             "reason": "상승 복귀 조건 충족: EMA5/EMA20 기울기 양수, 종가가 20EMA 위 4봉 연속입니다.",
             "final_trigger": "📈 상승 복귀 확인 → 추천",
-            "signal_date": "2026-12-22",
-            "score": 1854.0236,
+            "signal_date": "2026-12-23",
+            "score": 3430.1955,
             "signal_strength": 2,
             "signal_strength_label": "STRONG_UPTREND",
             "display": {
-              "last_close": "669.19",
-              "daily_return": "-1.30%",
-              "ema5": "665.35",
-              "ema20": "658.46",
-              "ema5_slope": "+1.9221",
-              "ema20_slope": "+0.8938",
-              "ema5_slope_pct": "+0.2897%",
-              "ema20_slope_pct": "+0.1359%",
-              "price_distance_pct": "1.63%"
+              "last_close": "677.26",
+              "daily_return": "+1.21%",
+              "ema5": "669.32",
+              "ema20": "659.91",
+              "ema5_slope": "+3.9714",
+              "ema20_slope": "+1.4458",
+              "ema5_slope_pct": "+0.5969%",
+              "ema20_slope_pct": "+0.2196%",
+              "price_distance_pct": "2.63%"
             }
           }
         ],
@@ -202,7 +202,6 @@
       },
       "chart_data": {
         "labels": [
-          "09-29",
           "09-30",
           "10-01",
           "10-02",
@@ -261,10 +260,10 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-22"
+          "12-22",
+          "12-23"
         ],
         "close_data": [
-          736.64,
           738.48,
           740.74,
           748.27,
@@ -323,28 +322,28 @@
           666.23,
           676.72,
           677.99,
-          669.19
+          669.19,
+          677.26
         ],
         "ema5_data": [
-          736.64,
-          737.26,
-          738.42,
-          741.7,
-          746.1,
-          750.18,
-          752.25,
-          750.26,
-          750.16,
-          748.35,
-          746.33,
-          740.11,
-          735.65,
-          726.62,
-          723.45,
-          721.09,
+          738.48,
+          739.23,
+          742.25,
+          746.46,
+          750.42,
+          752.42,
+          750.37,
+          750.23,
+          748.4,
+          746.36,
+          740.13,
+          735.67,
+          726.63,
+          723.46,
+          721.1,
           722.04,
           715.78,
-          711.57,
+          711.58,
           711.37,
           714.24,
           717.61,
@@ -385,69 +384,70 @@
           645.85,
           656.14,
           663.42,
-          665.35
+          665.35,
+          669.32
         ],
         "ema20_data": [
-          736.64,
-          736.79,
-          737.09,
-          737.95,
-          739.25,
-          740.72,
-          741.93,
-          742.26,
-          742.85,
-          743.0,
-          742.94,
-          741.77,
-          740.61,
-          738.15,
-          736.53,
-          734.98,
-          734.13,
-          731.75,
-          729.56,
-          728.12,
-          727.5,
-          727.26,
-          726.24,
-          723.4,
-          720.06,
-          717.29,
-          715.25,
-          709.91,
-          705.69,
-          703.57,
-          701.26,
-          700.33,
-          699.31,
-          697.72,
-          694.87,
-          691.86,
-          689.28,
-          685.79,
-          679.76,
-          677.47,
-          674.35,
-          671.16,
-          669.52,
+          738.48,
+          738.65,
+          739.39,
+          740.59,
+          741.95,
+          743.06,
+          743.31,
+          743.82,
+          743.89,
+          743.77,
+          742.53,
+          741.32,
+          738.8,
+          737.13,
+          735.53,
+          734.64,
+          732.22,
+          729.99,
+          728.53,
+          727.87,
+          727.6,
+          726.56,
+          723.69,
+          720.32,
+          717.54,
+          715.48,
+          710.13,
+          705.88,
+          703.75,
+          701.43,
+          700.49,
+          699.45,
+          697.85,
+          694.99,
+          691.97,
+          689.39,
+          685.89,
+          679.85,
+          677.55,
+          674.43,
+          671.23,
+          669.58,
+          668.61,
+          668.63,
+          668.36,
           668.56,
-          668.58,
-          668.31,
-          668.52,
-          667.34,
-          665.47,
-          664.18,
-          663.28,
-          660.84,
-          659.19,
-          657.0,
-          654.57,
-          653.28,
-          654.28,
-          656.01,
-          657.7,
-          658.58
+          667.39,
+          665.51,
+          664.21,
+          663.32,
+          660.87,
+          659.22,
+          657.03,
+          654.6,
+          653.31,
+          654.3,
+          656.03,
+          657.71,
+          658.6,
+          660.03
         ]
       }
     },
@@ -480,15 +480,15 @@
           "fallback_not_recommended=True"
         ],
         "display": {
-          "last_close": "24,615.00",
-          "daily_return": "+1.40%",
-          "ema5": "24,033.85",
-          "ema20": "24,420.72",
-          "ema5_slope": "+129.1452",
-          "ema20_slope": "+7.9296",
-          "ema5_slope_pct": "+0.5403%",
-          "ema20_slope_pct": "+0.0325%",
-          "price_distance_pct": "0.80%"
+          "last_close": "24,645.00",
+          "daily_return": "+1.52%",
+          "ema5": "24,039.30",
+          "ema20": "24,421.90",
+          "ema5_slope": "+134.5998",
+          "ema20_slope": "+9.1061",
+          "ema5_slope_pct": "+0.5631%",
+          "ema20_slope_pct": "+0.0373%",
+          "price_distance_pct": "0.91%"
         },
         "conditions": {
           "cond_ema_cross": false,
@@ -504,24 +504,24 @@
           "is_sideways": true
         },
         "condition_values": {
-          "ema20_strength_abs": 7.929648,
-          "ema20_strength_pct": 0.0325,
-          "price_distance_pct": 0.7955,
+          "ema20_strength_abs": 9.106119,
+          "ema20_strength_pct": 0.0373,
+          "price_distance_pct": 0.9135,
           "below_lookback_count": 4,
-          "down_acceleration_ratio": 16.2864
+          "down_acceleration_ratio": 14.7812
         },
         "latest_price_info": {
-          "last_close_raw": 24615.0,
+          "last_close_raw": 24645.0,
           "prev_close_raw": 24275.0,
-          "daily_return_pct_raw": 1.4
+          "daily_return_pct_raw": 1.52
         },
         "latest_indicator_info": {
-          "ema5_raw": 24033.8465,
-          "ema20_raw": 24420.7236,
-          "ema5_slope_raw": 129.14523,
-          "ema20_slope_raw": 7.929648,
-          "ema5_slope_pct": 0.5403,
-          "ema20_slope_pct": 0.0325
+          "ema5_raw": 24039.301,
+          "ema20_raw": 24421.9001,
+          "ema5_slope_raw": 134.599776,
+          "ema20_slope_raw": 9.106119,
+          "ema5_slope_pct": 0.5631,
+          "ema20_slope_pct": 0.0373
         }
       },
       "alt_review": {
@@ -540,17 +540,17 @@
             "action_bucket": "SELL",
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
-            "score": 30928.6204,
+            "score": 32880.5126,
             "display": {
-              "last_close": "33,840.00",
-              "daily_return": "+2.10%",
-              "ema5": "33,219.15",
-              "ema20": "34,772.30",
-              "ema5_slope": "+137.9662",
-              "ema20_slope": "-38.0531",
-              "ema5_slope_pct": "+0.4171%",
-              "ema20_slope_pct": "-0.1093%",
-              "price_distance_pct": "2.68%"
+              "last_close": "33,855.00",
+              "daily_return": "+2.14%",
+              "ema5": "33,221.88",
+              "ema20": "34,772.89",
+              "ema5_slope": "+140.6935",
+              "ema20_slope": "-37.4649",
+              "ema5_slope_pct": "+0.4253%",
+              "ema20_slope_pct": "-0.1076%",
+              "price_distance_pct": "2.64%"
             },
             "conditions": {
               "cond_ema_cross": false,
@@ -574,21 +574,21 @@
             "recommendation": "비추천",
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
-            "market_state": "SIDEWAYS",
-            "action_bucket": "SIDEWAYS",
-            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
-            "final_trigger": "🟡 하락 횡보 → 비추천",
-            "score": 42573.0652,
+            "market_state": "UNCLEAR",
+            "action_bucket": "SELL",
+            "reason": "추세가 명확하지 않아 보유 비추천입니다.",
+            "final_trigger": "⚖️ 방향 불명확 → 비추천",
+            "score": 30861.6117,
             "display": {
-              "last_close": "19,180.00",
-              "daily_return": "+0.50%",
-              "ema5": "18,734.32",
-              "ema20": "19,350.20",
-              "ema5_slope": "+99.0405",
-              "ema20_slope": "-6.9467",
-              "ema5_slope_pct": "+0.5315%",
-              "ema20_slope_pct": "-0.0359%",
-              "price_distance_pct": "0.88%"
+              "last_close": "19,090.00",
+              "daily_return": "+0.03%",
+              "ema5": "18,717.95",
+              "ema20": "19,346.67",
+              "ema5_slope": "+82.6768",
+              "ema20_slope": "-10.4761",
+              "ema5_slope_pct": "+0.4437%",
+              "ema20_slope_pct": "-0.0541%",
+              "price_distance_pct": "1.33%"
             },
             "conditions": {
               "cond_ema_cross": false,
@@ -601,7 +601,7 @@
               "cond_below_n": true,
               "cond_below_lookback_required": true,
               "cond_down_acceleration": true,
-              "is_sideways": true
+              "is_sideways": false
             }
           },
           {
@@ -616,17 +616,17 @@
             "action_bucket": "SELL",
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
-            "score": -75274.4662,
+            "score": -41701.6905,
             "display": {
-              "last_close": "20,057.00",
-              "daily_return": "+0.64%",
-              "ema5": "20,281.67",
-              "ema20": "21,289.55",
-              "ema5_slope": "-49.9269",
-              "ema20_slope": "-50.3081",
-              "ema5_slope_pct": "-0.2456%",
-              "ema20_slope_pct": "-0.2357%",
-              "price_distance_pct": "5.79%"
+              "last_close": "20,315.00",
+              "daily_return": "+1.93%",
+              "ema5": "20,328.58",
+              "ema20": "21,299.67",
+              "ema5_slope": "-3.0178",
+              "ema20_slope": "-40.1905",
+              "ema5_slope_pct": "-0.0148%",
+              "ema20_slope_pct": "-0.1883%",
+              "price_distance_pct": "4.62%"
             },
             "conditions": {
               "cond_ema_cross": false,
@@ -658,19 +658,19 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-24",
-            "score": 72501.8652,
+            "score": 76405.5502,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "24,615.00",
-              "daily_return": "+1.40%",
-              "ema5": "24,033.85",
-              "ema20": "24,420.72",
-              "ema5_slope": "+129.1452",
-              "ema20_slope": "+7.9296",
-              "ema5_slope_pct": "+0.5403%",
-              "ema20_slope_pct": "+0.0325%",
-              "price_distance_pct": "0.80%"
+              "last_close": "24,645.00",
+              "daily_return": "+1.52%",
+              "ema5": "24,039.30",
+              "ema20": "24,421.90",
+              "ema5_slope": "+134.5998",
+              "ema20_slope": "+9.1061",
+              "ema5_slope_pct": "+0.5631%",
+              "ema20_slope_pct": "+0.0373%",
+              "price_distance_pct": "0.91%"
             }
           },
           {
@@ -685,19 +685,19 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-24",
-            "score": 30928.6204,
+            "score": 32880.5126,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "33,840.00",
-              "daily_return": "+2.10%",
-              "ema5": "33,219.15",
-              "ema20": "34,772.30",
-              "ema5_slope": "+137.9662",
-              "ema20_slope": "-38.0531",
-              "ema5_slope_pct": "+0.4171%",
-              "ema20_slope_pct": "-0.1093%",
-              "price_distance_pct": "2.68%"
+              "last_close": "33,855.00",
+              "daily_return": "+2.14%",
+              "ema5": "33,221.88",
+              "ema20": "34,772.89",
+              "ema5_slope": "+140.6935",
+              "ema20_slope": "-37.4649",
+              "ema5_slope_pct": "+0.4253%",
+              "ema20_slope_pct": "-0.1076%",
+              "price_distance_pct": "2.64%"
             }
           },
           {
@@ -707,24 +707,24 @@
             "leveraged_display_name": "KODEX 미국S&P500에너지(합성)",
             "role": "ALTERNATIVE",
             "recommendation": "비추천",
-            "market_state": "SIDEWAYS",
-            "action_bucket": "SIDEWAYS",
-            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
-            "final_trigger": "🟡 하락 횡보 → 비추천",
+            "market_state": "UNCLEAR",
+            "action_bucket": "SELL",
+            "reason": "추세가 명확하지 않아 보유 비추천입니다.",
+            "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-24",
-            "score": 42573.0652,
+            "score": 30861.6117,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "19,180.00",
-              "daily_return": "+0.50%",
-              "ema5": "18,734.32",
-              "ema20": "19,350.20",
-              "ema5_slope": "+99.0405",
-              "ema20_slope": "-6.9467",
-              "ema5_slope_pct": "+0.5315%",
-              "ema20_slope_pct": "-0.0359%",
-              "price_distance_pct": "0.88%"
+              "last_close": "19,090.00",
+              "daily_return": "+0.03%",
+              "ema5": "18,717.95",
+              "ema20": "19,346.67",
+              "ema5_slope": "+82.6768",
+              "ema20_slope": "-10.4761",
+              "ema5_slope_pct": "+0.4437%",
+              "ema20_slope_pct": "-0.0541%",
+              "price_distance_pct": "1.33%"
             }
           },
           {
@@ -739,19 +739,19 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-24",
-            "score": -75274.4662,
+            "score": -41701.6905,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "20,057.00",
-              "daily_return": "+0.64%",
-              "ema5": "20,281.67",
-              "ema20": "21,289.55",
-              "ema5_slope": "-49.9269",
-              "ema20_slope": "-50.3081",
-              "ema5_slope_pct": "-0.2456%",
-              "ema20_slope_pct": "-0.2357%",
-              "price_distance_pct": "5.79%"
+              "last_close": "20,315.00",
+              "daily_return": "+1.93%",
+              "ema5": "20,328.58",
+              "ema20": "21,299.67",
+              "ema5_slope": "-3.0178",
+              "ema20_slope": "-40.1905",
+              "ema5_slope_pct": "-0.0148%",
+              "ema20_slope_pct": "-0.1883%",
+              "price_distance_pct": "4.62%"
             }
           }
         ],
@@ -769,19 +769,19 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-24",
-            "score": 72501.8652,
+            "score": 76405.5502,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "24,615.00",
-              "daily_return": "+1.40%",
-              "ema5": "24,033.85",
-              "ema20": "24,420.72",
-              "ema5_slope": "+129.1452",
-              "ema20_slope": "+7.9296",
-              "ema5_slope_pct": "+0.5403%",
-              "ema20_slope_pct": "+0.0325%",
-              "price_distance_pct": "0.80%"
+              "last_close": "24,645.00",
+              "daily_return": "+1.52%",
+              "ema5": "24,039.30",
+              "ema20": "24,421.90",
+              "ema5_slope": "+134.5998",
+              "ema20_slope": "+9.1061",
+              "ema5_slope_pct": "+0.5631%",
+              "ema20_slope_pct": "+0.0373%",
+              "price_distance_pct": "0.91%"
             }
           },
           {
@@ -796,19 +796,46 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-24",
-            "score": 30928.6204,
+            "score": 32880.5126,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "33,840.00",
-              "daily_return": "+2.10%",
-              "ema5": "33,219.15",
-              "ema20": "34,772.30",
-              "ema5_slope": "+137.9662",
-              "ema20_slope": "-38.0531",
-              "ema5_slope_pct": "+0.4171%",
-              "ema20_slope_pct": "-0.1093%",
-              "price_distance_pct": "2.68%"
+              "last_close": "33,855.00",
+              "daily_return": "+2.14%",
+              "ema5": "33,221.88",
+              "ema20": "34,772.89",
+              "ema5_slope": "+140.6935",
+              "ema20_slope": "-37.4649",
+              "ema5_slope_pct": "+0.4253%",
+              "ema20_slope_pct": "-0.1076%",
+              "price_distance_pct": "2.64%"
+            }
+          },
+          {
+            "symbol": "KODEX 미국S&P500에너지(합성)",
+            "display_name": "KODEX 미국S&P500에너지(합성)",
+            "leveraged_symbol": "KODEX 미국S&P500에너지(합성)",
+            "leveraged_display_name": "KODEX 미국S&P500에너지(합성)",
+            "role": "ALTERNATIVE",
+            "recommendation": "비추천",
+            "market_state": "UNCLEAR",
+            "action_bucket": "SELL",
+            "reason": "추세가 명확하지 않아 보유 비추천입니다.",
+            "final_trigger": "⚖️ 방향 불명확 → 비추천",
+            "signal_date": "2026-12-24",
+            "score": 30861.6117,
+            "signal_strength": 0,
+            "signal_strength_label": "NOT_RECOMMENDED",
+            "display": {
+              "last_close": "19,090.00",
+              "daily_return": "+0.03%",
+              "ema5": "18,717.95",
+              "ema20": "19,346.67",
+              "ema5_slope": "+82.6768",
+              "ema20_slope": "-10.4761",
+              "ema5_slope_pct": "+0.4437%",
+              "ema20_slope_pct": "-0.0541%",
+              "price_distance_pct": "1.33%"
             }
           },
           {
@@ -823,51 +850,23 @@
             "reason": "추세가 명확하지 않아 보유 비추천입니다.",
             "final_trigger": "⚖️ 방향 불명확 → 비추천",
             "signal_date": "2026-12-24",
-            "score": -75274.4662,
+            "score": -41701.6905,
             "signal_strength": 0,
             "signal_strength_label": "NOT_RECOMMENDED",
             "display": {
-              "last_close": "20,057.00",
-              "daily_return": "+0.64%",
-              "ema5": "20,281.67",
-              "ema20": "21,289.55",
-              "ema5_slope": "-49.9269",
-              "ema20_slope": "-50.3081",
-              "ema5_slope_pct": "-0.2456%",
-              "ema20_slope_pct": "-0.2357%",
-              "price_distance_pct": "5.79%"
+              "last_close": "20,315.00",
+              "daily_return": "+1.93%",
+              "ema5": "20,328.58",
+              "ema20": "21,299.67",
+              "ema5_slope": "-3.0178",
+              "ema20_slope": "-40.1905",
+              "ema5_slope_pct": "-0.0148%",
+              "ema20_slope_pct": "-0.1883%",
+              "price_distance_pct": "4.62%"
             }
           }
         ],
-        "sideways_assets": [
-          {
-            "symbol": "KODEX 미국S&P500에너지(합성)",
-            "display_name": "KODEX 미국S&P500에너지(합성)",
-            "leveraged_symbol": "KODEX 미국S&P500에너지(합성)",
-            "leveraged_display_name": "KODEX 미국S&P500에너지(합성)",
-            "role": "ALTERNATIVE",
-            "recommendation": "비추천",
-            "market_state": "SIDEWAYS",
-            "action_bucket": "SIDEWAYS",
-            "reason": "하락 추세에서 횡보 구간으로 판단되어 보유 비추천입니다.",
-            "final_trigger": "🟡 하락 횡보 → 비추천",
-            "signal_date": "2026-12-24",
-            "score": 42573.0652,
-            "signal_strength": 0,
-            "signal_strength_label": "NOT_RECOMMENDED",
-            "display": {
-              "last_close": "19,180.00",
-              "daily_return": "+0.50%",
-              "ema5": "18,734.32",
-              "ema20": "19,350.20",
-              "ema5_slope": "+99.0405",
-              "ema20_slope": "-6.9467",
-              "ema5_slope_pct": "+0.5315%",
-              "ema20_slope_pct": "-0.0359%",
-              "price_distance_pct": "0.88%"
-            }
-          }
-        ]
+        "sideways_assets": []
       },
       "chart_data": {
         "labels": [
@@ -992,7 +991,7 @@
           24665.0,
           24590.0,
           24275.0,
-          24615.0
+          24645.0
         ],
         "ema5_data": [
           27107.0,
@@ -1054,7 +1053,7 @@
           23651.84,
           23822.41,
           23904.7,
-          24033.85
+          24039.3
         ],
         "ema20_data": [
           27107.0,
@@ -1116,7 +1115,7 @@
           24407.64,
           24414.79,
           24409.31,
-          24417.38
+          24418.55
         ]
       }
     }
