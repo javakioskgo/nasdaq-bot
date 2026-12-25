@@ -1,7 +1,7 @@
 {
   "title": "국내 / 해외 ETF 보유전략",
-  "today_date": "2026-12-24",
-  "generated_at_kst": "2026-12-24 23:17:14 KST",
+  "today_date": "2026-12-25",
+  "generated_at_kst": "2026-12-25 10:16:43 KST",
   "page_notice": "국내/해외 모두 직전 거래일 마감 기준",
   "markets": {
     "overseas": {
@@ -59,7 +59,7 @@
           "is_sideways": false
         },
         "condition_values": {
-          "ema20_strength_abs": 1.445818,
+          "ema20_strength_abs": 1.445799,
           "ema20_strength_pct": 0.2196,
           "price_distance_pct": 2.6291,
           "below_lookback_count": 0,
@@ -72,9 +72,9 @@
         },
         "latest_indicator_info": {
           "ema5_raw": 669.3172,
-          "ema20_raw": 659.9102,
+          "ema20_raw": 659.9104,
           "ema5_slope_raw": 3.971384,
-          "ema20_slope_raw": 1.445818,
+          "ema20_slope_raw": 1.445799,
           "ema5_slope_pct": 0.5969,
           "ema20_slope_pct": 0.2196
         }
@@ -98,7 +98,7 @@
             "reason": "상승 복귀 조건 충족: EMA5/EMA20 기울기 양수, 종가가 20EMA 위 4봉 연속입니다.",
             "final_trigger": "📈 상승 복귀 확인 → 추천",
             "signal_date": "2026-12-23",
-            "score": 3430.1955,
+            "score": 3430.1764,
             "signal_strength": 2,
             "signal_strength_label": "STRONG_UPTREND",
             "display": {
@@ -125,7 +125,7 @@
             "reason": "상승 복귀 조건 충족: EMA5/EMA20 기울기 양수, 종가가 20EMA 위 4봉 연속입니다.",
             "final_trigger": "📈 상승 복귀 확인 → 추천",
             "signal_date": "2026-12-23",
-            "score": 3430.1955,
+            "score": 3430.1764,
             "signal_strength": 2,
             "signal_strength_label": "STRONG_UPTREND",
             "display": {
@@ -154,7 +154,7 @@
             "reason": "상승 복귀 조건 충족: EMA5/EMA20 기울기 양수, 종가가 20EMA 위 4봉 연속입니다.",
             "final_trigger": "📈 상승 복귀 확인 → 추천",
             "signal_date": "2026-12-23",
-            "score": 3430.1955,
+            "score": 3430.1764,
             "signal_strength": 2,
             "signal_strength_label": "STRONG_UPTREND",
             "display": {
@@ -181,7 +181,7 @@
             "reason": "상승 복귀 조건 충족: EMA5/EMA20 기울기 양수, 종가가 20EMA 위 4봉 연속입니다.",
             "final_trigger": "📈 상승 복귀 확인 → 추천",
             "signal_date": "2026-12-23",
-            "score": 3430.1955,
+            "score": 3430.1764,
             "signal_strength": 2,
             "signal_strength_label": "STRONG_UPTREND",
             "display": {
